@@ -1,0 +1,4 @@
+#Mon Jul 13 09:06:20 IRST 2026
+base.0=/home/z/Sources/talki-walkie/app/build/intermediates/dex/release/minifyReleaseWithR8/classes.dex
+path.0=classes.dex
+renamed.0=classes.dex

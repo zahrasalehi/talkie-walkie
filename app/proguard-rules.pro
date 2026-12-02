@@ -1,0 +1,2 @@
+-keep class android.net.nsd.** { *; }
+-keep class com.talkiwalkie.** { *; }

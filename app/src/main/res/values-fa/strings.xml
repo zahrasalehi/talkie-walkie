@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">walkie-talkie</string>
+    <string name="hold_to_talk">نگه‌دار برای صحبت</string>
+    <string name="talking">در حال صحبت…</string>
+    <string name="transmitting">● در حال ارسال</string>
+    <string name="mic_locked">🔒 میکروفون قفل است — برای آزاد کردن ضربه بزنید</string>
+    <string name="swipe_lock_hint">برای قفل میکروفون به بالا بکشید ↑</string>
+    <string name="searching_for_users">در حال جستجوی کاربران در این شبکه…</string>
+    <string name="refresh_search">تازه‌سازی جستجو</string>
+    <string name="vpn_warning">کاربری نمایش داده نمی‌شود؟ VPN را غیرفعال کنید — ممکن است مانع شناسایی دستگاه‌ها در شبکه محلی شود.</string>
+    <string name="permission_denied_title">دسترسی به میکروفون لازم است</string>
+    <string name="permission_denied_body">walkie-talkie برای کارکرد به دسترسی میکروفون و دستگاه‌های مجاور نیاز دارد. برای اعطای آن‌ها روی دکمه زیر ضربه بزنید.</string>
+    <string name="grant_permissions">اعطای مجوزها</string>
+    <string name="set_your_name">نام شما در این شبکه</string>
+    <string name="name_hint">مثلاً: علی، گوشی آشپزخانه…</string>
+    <string name="edit_name">ویرایش نام</string>
+
+    <!-- Menu -->
+    <string name="menu">منو</string>
+    <string name="tour_label">راهنما</string>
+    <string name="settings">تنظیمات</string>
+    <string name="about">درباره</string>
+
+    <!-- Tour -->
+    <string name="tour_slide1_title">walkie-talkie روی وای‌فای</string>
+    <string name="tour_slide1_body">این اپ گوشی شما را به یک walkie-talkie تبدیل می‌کند. بدون اینترنت، بدون حساب کاربری — فقط شبکه وای‌فای محلی.</string>
+    <string name="tour_slide2_title">کشف خودکار کاربران نزدیک</string>
+    <string name="tour_slide2_body">هر کسی که walkie-talkie را روی همان شبکه اجرا کند، به‌طور خودکار نمایش داده می‌شود. نیازی به تنظیمات یا جفت‌سازی نیست.</string>
+    <string name="tour_slide3_title">نگه‌دار برای صحبت</string>
+    <string name="tour_slide3_body">دکمه بزرگ را فشار دهید و نگه دارید تا صحبت کنید. رها کنید تا گوش دهید. همه روی شبکه صدای شما را می‌شنوند.</string>
+    <string name="tour_slide4_title">میکروفون را قفل کنید</string>
+    <string name="tour_slide4_body">در حالی که دکمه میکروفون را نگه داشته‌اید، انگشت خود را به بالا بکشید تا قفل شود — میکروفون بدون نگه داشتن فعال می‌ماند. عالی برای مکالمات بدون دست. برای آزاد کردن روی دکمه ضربه بزنید.</string>
+    <string name="tour_slide5_title">همزمان صحبت کنید</string>
+    <string name="tour_slide5_body">همه می‌توانند همزمان صحبت کنند — بدون انتظار، بدون قطع شدن. اپ همه صداها را ترکیب می‌کند تا کسی قطع نشود.</string>
+    <string name="tour_slide6_title">حالت پس‌زمینه</string>
+    <string name="tour_slide6_body">برای باز نگه داشتن کانال هنگام استفاده از برنامه‌های دیگر یا قفل کردن صفحه، روی آیکون سیگنال ضربه بزنید.\n\nبدون نیاز به بودن در برنامه، همچنان می‌توانید صدای شبکه را دریافت کنید.</string>
+    <string name="next">بعدی</string>
+    <string name="get_started">شروع کن</string>
+    <string name="skip">رد کردن</string>
+
+    <!-- Background mode -->
+    <string name="bg_mode_on">حالت پس‌زمینه روشن</string>
+    <string name="bg_mode_off">توقف حالت پس‌زمینه</string>
+    <string name="bg_channel_name">walkie-talkie فعال</string>
+    <string name="bg_notif_title">walkie-talkie فعال است</string>
+    <string name="bg_notif_text">کانال باز است — می‌توانید برنامه‌ها را عوض کنید</string>
+    <string name="bg_notif_stop">توقف</string>
+    <string name="bg_hint_title">حالت پس‌زمینه</string>
+    <string name="bg_hint_body">کانال را در حالی که از برنامه‌های دیگر استفاده می‌کنید یا صفحه را قفل می‌کنید، باز نگه می‌دارد.\n\nبدون نیاز به بودن در برنامه، همچنان می‌توانید صدای شبکه را دریافت کنید.</string>
+    <string name="bg_hint_got_it">متوجه شدم</string>
+    <string name="bg_stay_in_app">در اپ بمان</string>
+    <string name="bg_go_to_background">برو به پس‌زمینه</string>
+
+    <!-- Settings -->
+    <string name="language">زبان</string>
+    <string name="lang_english">English</string>
+    <string name="lang_farsi">فارسی</string>
+    <string name="theme">پوسته</string>
+    <string name="theme_system">پیرو سیستم</string>
+    <string name="theme_light">روشن</string>
+    <string name="theme_dark">تاریک</string>
+
+    <!-- About -->
+    <string name="about_title">درباره walkie-talkie</string>
+    <string name="about_body">این اپ هر گوشی اندرویدی را از طریق شبکه وای‌فای محلی به یک walkie-talkie تبدیل می‌کند.\n\nبدون اینترنت، بدون سرور، بدون حساب کاربری — فقط اپ را روی هر دستگاهی در همان شبکه باز کنید و صحبت کنید.\n\nنحوه کارکرد:\n• کشف خودکار همه افراد در شبکه از طریق mDNS\n• انتقال صدا از طریق UDP خام — بدون سرور ابری\n• نگه‌دار تا صحبت کنی؛ در حال نگه داشتن، به بالا بکش تا قفل شود\n• همه می‌توانند همزمان صحبت کنند\n• حالت پس‌زمینه کانال را باز نگه می‌دارد\n• پشتیبانی از حداکثر ۱۰ نفر همزمان</string>
+    <string name="version">نسخه</string>
+    <string name="privacy_title">حریم خصوصی</string>
+    <string name="privacy_body">این اپ هیچ داده شخصی را جمع‌آوری، ذخیره یا به سرورهای خارجی ارسال نمی‌کند. صدا فقط در شبکه وای‌فای محلی شما منتقل می‌شود. بدون حساب کاربری، بدون فضای ابری، بدون ردیابی.</string>
+    <string name="join_channel">به کانال ما بپیوندید</string>
+</resources>

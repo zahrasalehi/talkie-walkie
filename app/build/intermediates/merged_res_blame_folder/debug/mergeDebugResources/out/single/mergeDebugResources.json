@@ -1,0 +1,126 @@
+[
+    {
+        "merged": "com.talkiwalkie.app-debug-38:/layout_item_peer.xml.flat",
+        "source": "com.talkiwalkie.app-main-40:/layout/item_peer.xml"
+    },
+    {
+        "merged": "com.talkiwalkie.app-debug-38:/layout_dialog_edit_name.xml.flat",
+        "source": "com.talkiwalkie.app-main-40:/layout/dialog_edit_name.xml"
+    },
+    {
+        "merged": "com.talkiwalkie.app-debug-38:/drawable_ic_sun.xml.flat",
+        "source": "com.talkiwalkie.app-main-40:/drawable/ic_sun.xml"
+    },
+    {
+        "merged": "com.talkiwalkie.app-debug-38:/layout_fragment_tour.xml.flat",
+        "source": "com.talkiwalkie.app-main-40:/layout/fragment_tour.xml"
+    },
+    {
+        "merged": "com.talkiwalkie.app-debug-38:/drawable_ic_group_talk.xml.flat",
+        "source": "com.talkiwalkie.app-main-40:/drawable/ic_group_talk.xml"
+    },
+    {
+        "merged": "com.talkiwalkie.app-debug-38:/drawable_ic_edit.xml.flat",
+        "source": "com.talkiwalkie.app-main-40:/drawable/ic_edit.xml"
+    },
+    {
+        "merged": "com.talkiwalkie.app-debug-38:/anim_slide_in_right.xml.flat",
+        "source": "com.talkiwalkie.app-main-40:/anim/slide_in_right.xml"
+    },
+    {
+        "merged": "com.talkiwalkie.app-debug-38:/drawable_ic_background_mode.xml.flat",
+        "source": "com.talkiwalkie.app-main-40:/drawable/ic_background_mode.xml"
+    },
+    {
+        "merged": "com.talkiwalkie.app-debug-38:/drawable_ic_wifi.xml.flat",
+        "source": "com.talkiwalkie.app-main-40:/drawable/ic_wifi.xml"
+    },
+    {
+        "merged": "com.talkiwalkie.app-debug-38:/anim_slide_out_left.xml.flat",
+        "source": "com.talkiwalkie.app-main-40:/anim/slide_out_left.xml"
+    },
+    {
+        "merged": "com.talkiwalkie.app-debug-38:/menu_lobby_menu.xml.flat",
+        "source": "com.talkiwalkie.app-main-40:/menu/lobby_menu.xml"
+    },
+    {
+        "merged": "com.talkiwalkie.app-debug-38:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "com.talkiwalkie.app-main-40:/mipmap-anydpi-v26/ic_launcher.xml"
+    },
+    {
+        "merged": "com.talkiwalkie.app-debug-38:/layout_fragment_lobby.xml.flat",
+        "source": "com.talkiwalkie.app-main-40:/layout/fragment_lobby.xml"
+    },
+    {
+        "merged": "com.talkiwalkie.app-debug-38:/drawable_bg_ptt_active.xml.flat",
+        "source": "com.talkiwalkie.app-main-40:/drawable/bg_ptt_active.xml"
+    },
+    {
+        "merged": "com.talkiwalkie.app-debug-38:/mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "com.talkiwalkie.app-main-40:/mipmap-anydpi-v26/ic_launcher_round.xml"
+    },
+    {
+        "merged": "com.talkiwalkie.app-debug-38:/layout_activity_main.xml.flat",
+        "source": "com.talkiwalkie.app-main-40:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.talkiwalkie.app-debug-38:/drawable_ic_moon.xml.flat",
+        "source": "com.talkiwalkie.app-main-40:/drawable/ic_moon.xml"
+    },
+    {
+        "merged": "com.talkiwalkie.app-debug-38:/drawable_bg_ptt_idle.xml.flat",
+        "source": "com.talkiwalkie.app-main-40:/drawable/bg_ptt_idle.xml"
+    },
+    {
+        "merged": "com.talkiwalkie.app-debug-38:/xml_locales_config.xml.flat",
+        "source": "com.talkiwalkie.app-main-40:/xml/locales_config.xml"
+    },
+    {
+        "merged": "com.talkiwalkie.app-debug-38:/drawable_ic_lock.xml.flat",
+        "source": "com.talkiwalkie.app-main-40:/drawable/ic_lock.xml"
+    },
+    {
+        "merged": "com.talkiwalkie.app-debug-38:/drawable_ic_mic.xml.flat",
+        "source": "com.talkiwalkie.app-main-40:/drawable/ic_mic.xml"
+    },
+    {
+        "merged": "com.talkiwalkie.app-debug-38:/layout_bottom_sheet_settings.xml.flat",
+        "source": "com.talkiwalkie.app-main-40:/layout/bottom_sheet_settings.xml"
+    },
+    {
+        "merged": "com.talkiwalkie.app-debug-38:/drawable_ic_talking_ring.xml.flat",
+        "source": "com.talkiwalkie.app-main-40:/drawable/ic_talking_ring.xml"
+    },
+    {
+        "merged": "com.talkiwalkie.app-debug-38:/drawable_ic_launcher_background.xml.flat",
+        "source": "com.talkiwalkie.app-main-40:/drawable/ic_launcher_background.xml"
+    },
+    {
+        "merged": "com.talkiwalkie.app-debug-38:/drawable_ic_mic_off.xml.flat",
+        "source": "com.talkiwalkie.app-main-40:/drawable/ic_mic_off.xml"
+    },
+    {
+        "merged": "com.talkiwalkie.app-debug-38:/drawable_bg_dot.xml.flat",
+        "source": "com.talkiwalkie.app-main-40:/drawable/bg_dot.xml"
+    },
+    {
+        "merged": "com.talkiwalkie.app-debug-38:/drawable_bg_ptt_locked.xml.flat",
+        "source": "com.talkiwalkie.app-main-40:/drawable/bg_ptt_locked.xml"
+    },
+    {
+        "merged": "com.talkiwalkie.app-debug-38:/drawable_ic_launcher_foreground.xml.flat",
+        "source": "com.talkiwalkie.app-main-40:/drawable/ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "com.talkiwalkie.app-debug-38:/drawable_bg_avatar.xml.flat",
+        "source": "com.talkiwalkie.app-main-40:/drawable/bg_avatar.xml"
+    },
+    {
+        "merged": "com.talkiwalkie.app-debug-38:/drawable_ic_person.xml.flat",
+        "source": "com.talkiwalkie.app-main-40:/drawable/ic_person.xml"
+    },
+    {
+        "merged": "com.talkiwalkie.app-debug-38:/drawable_ic_menu_dots.xml.flat",
+        "source": "com.talkiwalkie.app-main-40:/drawable/ic_menu_dots.xml"
+    }
+]

@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Walkie-talkie body -->
+    <path
+        android:fillColor="#4CAF50"
+        android:pathData="M39,24 L69,24 Q76,24 76,31 L76,82 Q76,89 69,89 L39,89 Q32,89 32,82 L32,31 Q32,24 39,24 Z" />
+
+    <!-- Antenna -->
+    <path
+        android:strokeColor="#4CAF50"
+        android:strokeWidth="5"
+        android:pathData="M54,24 L54,10" />
+    <path
+        android:fillColor="#4CAF50"
+        android:pathData="M50,10 L54,4 L58,10 Z" />
+
+    <!-- Speaker grille -->
+    <path
+        android:fillColor="#2E7D32"
+        android:pathData="M38,30 L70,30 L70,47 L38,47 Z" />
+    <path
+        android:strokeColor="#4CAF50"
+        android:strokeWidth="2.5"
+        android:pathData="M42,36 L66,36" />
+    <path
+        android:strokeColor="#4CAF50"
+        android:strokeWidth="2.5"
+        android:pathData="M42,41 L66,41" />
+
+    <!-- Display -->
+    <path
+        android:fillColor="#1B5E20"
+        android:pathData="M40,50 L68,50 L68,61 L40,61 Z" />
+    <!-- Signal bars on display -->
+    <path
+        android:fillColor="#4CAF50"
+        android:pathData="M44,58 L44,56 L47,56 L47,58 Z" />
+    <path
+        android:fillColor="#4CAF50"
+        android:pathData="M50,58 L50,54 L53,54 L53,58 Z" />
+    <path
+        android:fillColor="#4CAF50"
+        android:pathData="M56,58 L56,52 L59,52 L59,58 Z" />
+    <path
+        android:fillColor="#4CAF50"
+        android:pathData="M62,58 L62,50 L65,50 L65,58 Z" />
+
+    <!-- PTT side button -->
+    <path
+        android:fillColor="#388E3C"
+        android:pathData="M32,57 L26,57 Q24,57 24,60 L24,70 Q24,73 26,73 L32,73 Z" />
+
+    <!-- Volume knob area -->
+    <path
+        android:fillColor="#2E7D32"
+        android:pathData="M44,65 L64,65 L64,82 L44,82 Z" />
+    <path
+        android:fillColor="#4CAF50"
+        android:pathData="M54,73 m-5,0 a5,5 0,1,0 10,0 a5,5 0,1,0 -10,0" />
+    <path
+        android:fillColor="#2E7D32"
+        android:pathData="M54,73 m-2,0 a2,2 0,1,0 4,0 a2,2 0,1,0 -4,0" />
+
+</vector>
